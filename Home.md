@@ -1,1 +1,2 @@
-Welcome to the rero21.ch wiki!
+1. [[rero21's setup|Setup]]
+1. [[rero21's publication workflow|Publication-workflow]]
